@@ -121,7 +121,7 @@ Choose rtk if you want broad command coverage across many agents, and context-mo
 - `slim.py` merges stdout and stderr and shows output when the command ends. After 30 seconds it prints the path of the live log. It is not for interactive programs.
 - Allowlisting `slim.py` in your permissions would allow any command through it. Do not.
 - Raw outputs may contain whatever your commands print, secrets included. They stay in your temp folder, are pruned after 7 days or 200 MB, and `slim.py clean` deletes them. `TOKEN_THRIFT_RAW_DIR` moves them.
-- The tests are set up to run on Windows, macOS and Linux with Python 3.9 and 3.14 (`.github/workflows/tests.yml`). The hook has been tried in a live Claude Code session on Windows only.
+- The tests are set up to run on Windows, macOS and Linux with Python 3.9 and 3.14 (`.github/workflows/tests.yml`). So far they have passed on Windows only; macOS and Linux runs are pending. The hook has been tried in a live Claude Code session on Windows only.
 - The path of the saved log is printed. It contains no user name on macOS and Linux with the default temp folder. On Windows the temp folder itself is inside your user profile, so set `TOKEN_THRIFT_RAW_DIR` if you paste output in public.
 
 ## Troubleshooting
