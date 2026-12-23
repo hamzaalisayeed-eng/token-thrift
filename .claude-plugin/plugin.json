@@ -1,0 +1,9 @@
+{
+  "name": "token-thrift",
+  "version": "1.0.0",
+  "description": "Measure where Claude Code tokens go, then cut the waste without hiding failures.",
+  "author": { "name": "hamzaalisayeed-eng" },
+  "repository": "https://github.com/hamzaalisayeed-eng/token-thrift",
+  "license": "MIT",
+  "keywords": ["tokens", "cost", "context", "usage", "output"]
+}

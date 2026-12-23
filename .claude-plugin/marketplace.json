@@ -1,0 +1,8 @@
+{
+  "name": "token-thrift",
+  "owner": { "name": "hamzaalisayeed-eng" },
+  "description": "Marketplace for the token-thrift skill",
+  "plugins": [
+    { "name": "token-thrift", "source": "./", "description": "Measure where Claude Code tokens go, then cut the waste without hiding failures." }
+  ]
+}
